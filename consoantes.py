@@ -1,4 +1,4 @@
-"""Contagem de consoantes."""
+"""Contagem de consoantes; a letra ``y`` não conta."""
 
 import unicodedata
 
