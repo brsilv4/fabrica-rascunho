@@ -22,6 +22,15 @@ class TestSoma(unittest.TestCase):
         fonte = Path(__file__).with_name("soma.py").read_text(encoding="utf-8")
         self.assertIn("# revisão simulada 1", fonte.splitlines())
 
+    def test_marcacao_da_segunda_revisao(self):
+        fonte = Path(__file__).with_name("soma.py").read_text(encoding="utf-8")
+        linhas = fonte.splitlines()
+        self.assertIn("# revisão simulada 2", linhas)
+        self.assertGreater(
+            linhas.index("# revisão simulada 2"),
+            linhas.index("# revisão simulada 1"),
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
