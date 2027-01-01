@@ -1,4 +1,3 @@
-<<<<<<< cd6a26fe4a52a3bfe5ca6c9bdde3f8c0b4623e17
 """Funções utilitárias de texto."""
 
 import unicodedata
@@ -15,9 +14,6 @@ def contar_vogais(texto: str) -> int:
         raise TypeError("texto deve ser str")
     normalizado = unicodedata.normalize("NFC", texto)
     return sum(caractere in _VOGAIS for caractere in normalizado)
-||||||| d2f07be
-=======
-"""Utilidades de texto."""
 
 
 def inverter(texto: str) -> str:
@@ -25,4 +21,3 @@ def inverter(texto: str) -> str:
     if not isinstance(texto, str):
         raise TypeError(f"esperado str, recebido {type(texto).__name__}")
     return texto[::-1]
->>>>>>> e1dca33dfe9d336058b3910819b126b6f9533e26

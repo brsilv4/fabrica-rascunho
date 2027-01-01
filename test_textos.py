@@ -1,7 +1,6 @@
 import unittest
 
-<<<<<<< cd6a26fe4a52a3bfe5ca6c9bdde3f8c0b4623e17
-from textos import contar_vogais
+from textos import contar_vogais, inverter
 
 
 class ContarVogaisTest(unittest.TestCase):
@@ -29,9 +28,6 @@ class ContarVogaisTest(unittest.TestCase):
             with self.subTest(entrada=entrada):
                 with self.assertRaises(TypeError):
                     contar_vogais(entrada)
-||||||| d2f07be
-=======
-from textos import inverter
 
 
 class TestInverter(unittest.TestCase):
@@ -49,7 +45,6 @@ class TestInverter(unittest.TestCase):
             with self.subTest(entrada=entrada):
                 with self.assertRaises(TypeError):
                     inverter(entrada)
->>>>>>> e1dca33dfe9d336058b3910819b126b6f9533e26
 
 
 if __name__ == "__main__":
