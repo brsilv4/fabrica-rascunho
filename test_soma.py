@@ -1,4 +1,5 @@
 import unittest
+from pathlib import Path
 
 from soma import soma
 
@@ -16,6 +17,10 @@ class TestSoma(unittest.TestCase):
     def test_zero(self):
         self.assertEqual(soma(0, 0), 0)
         self.assertEqual(soma(0, 7), 7)
+
+    def test_marcacao_da_revisao(self):
+        fonte = Path(__file__).with_name("soma.py").read_text(encoding="utf-8")
+        self.assertIn("# revisão simulada 1", fonte.splitlines())
 
 
 if __name__ == "__main__":
