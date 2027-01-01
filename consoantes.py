@@ -2,13 +2,13 @@
 
 import unicodedata
 
-_CONSOANTES = frozenset("bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ")
+_CONSOANTES = frozenset("bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ")
 
 
 def contar_consoantes(texto: str) -> int:
     """Conta as consoantes sem sinal de a a z, maiúsculas ou minúsculas.
 
-    Levanta TypeError se ``texto`` não for ``str``.
+    A letra ``y`` não conta. Levanta TypeError se ``texto`` não for ``str``.
     """
     if not isinstance(texto, str):
         raise TypeError("texto deve ser str")

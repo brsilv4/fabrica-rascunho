@@ -18,8 +18,12 @@ class ContarConsoantesTest(unittest.TestCase):
         self.assertEqual(contar_consoantes("BRASIL"), 4)
 
     def test_alfabeto(self):
-        self.assertEqual(contar_consoantes(string.ascii_lowercase), 21)
-        self.assertEqual(contar_consoantes(string.ascii_uppercase), 21)
+        self.assertEqual(contar_consoantes(string.ascii_lowercase), 20)
+        self.assertEqual(contar_consoantes(string.ascii_uppercase), 20)
+
+    def test_y_nao_conta(self):
+        self.assertEqual(contar_consoantes("yY"), 0)
+        self.assertEqual(contar_consoantes("Yoyo"), 0)
 
     def test_cedilha(self):
         self.assertEqual(contar_consoantes("çÇ"), 0)
