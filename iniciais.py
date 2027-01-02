@@ -2,6 +2,7 @@
 
 import unicodedata
 
+# A comparação com estas partículas é feita em minúsculas.
 PARTICULAS = frozenset({"da", "de", "do", "das", "dos", "e"})
 
 
