@@ -14,8 +14,17 @@ class IniciaisTest(unittest.TestCase):
     def test_espacos_variados(self):
         self.assertEqual(iniciais("  ana \t maria\n silva  "), "AMS")
 
-    def test_particula_conta_como_palavra(self):
-        self.assertEqual(iniciais("maria da silva"), "MDS")
+    def test_particula_fica_de_fora(self):
+        self.assertEqual(iniciais("maria da silva"), "MS")
+
+    def test_todas_as_particulas_em_qualquer_caixa(self):
+        for particula in ("da", "de", "do", "das", "dos", "e"):
+            for forma in (particula, particula.upper(), particula.title()):
+                with self.subTest(particula=forma):
+                    self.assertEqual(iniciais(f"maria {forma} silva"), "MS")
+
+    def test_palavra_que_so_comeca_como_particula(self):
+        self.assertEqual(iniciais("davi dorneles esteves"), "DDE")
 
     def test_hifen_nao_separa_palavras(self):
         self.assertEqual(iniciais("ana-maria silva"), "AS")
