@@ -25,5 +25,10 @@ class TestMilhasParaKm(unittest.TestCase):
         self.assertAlmostEqual(milhas_para_km(-10), -16.09344)
 
 
+class TestIdaEVolta(unittest.TestCase):
+    def test_km_para_milhas_e_de_volta(self):
+        self.assertAlmostEqual(milhas_para_km(km_para_milhas(42.195)), 42.195)
+
+
 if __name__ == "__main__":
     unittest.main()
