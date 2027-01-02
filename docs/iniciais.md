@@ -5,4 +5,4 @@
 Estas partículas ficam de fora, em maiúsculas ou minúsculas:
 `da`, `de`, `do`, `das`, `dos` e `e`.
 
-Exemplo: `iniciais("maria da silva")` devolve `"MS"`.
+Exemplo: `iniciais("maria da silva")` devolve `"MS"`, e `iniciais("ana e silva")` devolve `"AS"`.
