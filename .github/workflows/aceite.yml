@@ -1,9 +1,0 @@
-# Só existe para o aceite do passo 3 da Fase 2 da fábrica. Não roda sozinho: o gatilho é manual.
-name: aceite
-on: workflow_dispatch
-permissions: {}
-jobs:
-  nada:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo nada
